@@ -1,0 +1,24 @@
+
+added 31 packages, and audited 32 packages in 8s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+
+--- npm run build ---
+
+> telonyx-downloader-command-ui-footer-no-love@1.10.2 build
+> tsc && vite build
+
+[36mvite v8.0.10 [32mbuilding client environment for production...[36m[39m
+[2K
+transforming...[32m✓[39m 2140 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[0m[32mindex.html                 [39m[2m[1m  0.95 kB[0m[0m[2m │ gzip:   0.53 kB[0m
+[2mdist/[0m[2massets/[0m[35mindex-CnvwbZKV.css  [39m[2m[1m117.80 kB[0m[0m[2m │ gzip:  20.62 kB[0m
+[2mdist/[0m[2massets/[0m[36mindex-BbU3NDbX.js   [39m[2m[1m369.41 kB[0m[0m[2m │ gzip: 114.73 kB[0m
+
+[32m✓ built in 2.23s[39m
